@@ -1,25 +1,26 @@
 {
-  "name": "GlobalUniques",
-  "uniques": [
-    "Cannot build [Giant Death Robot] units",
-    "Cannot build [Future Soldier] units",
-    "[+15]% Strength <for [Military] units> <after discovering [Future Tech]>",
-    "[+20]% Strength <for [Guided Missile] units>",
-    "New [Fighter] units start with [200] XP [in all cities] <for [America] Civilizations>",
-    "New [Bomber] units start with [200] XP [in all cities] <for [America] Civilizations>",
-    "New [Aircraft Carrier] units start with [200] XP [in all cities] <for [America] Civilizations>",
-    "New [Submarine] units start with [200] XP [in all cities] <for [America] Civilizations>",
-    "New [Melee Water] units start with [100] XP [in all cities] <for [America] Civilizations>",
-    "New [Gunpowder] units start with [100] XP [in all cities] <for [America] Civilizations>",
-    "[+15]% Strength <for [Fighter] units> <for [America] Civilizations>",
-    "[+15]% Strength <for [Bomber] units> <for [America] Civilizations>",
-    "[+15]% Strength <for [Aircraft Carrier] units> <for [America] Civilizations>",
-    "[+15]% Strength <for [Submarine] units> <for [America] Civilizations>"
-  ],
-  "unitUniques": [
-    "Can carry [3] extra [Aircraft] units <for [Carrier] units>",
-    "Can carry [18] extra [Missile] units <for [Nuclear Submarine] units>",
-    "[This Unit] is destroyed <upon turn start> <for [Missile] units> <in [City center] tiles> <in tiles adjacent to [Fallout] tiles>",
-    "[This Unit] is destroyed <upon turn start> <for [Bomber] units> <in [City center] tiles> <in tiles adjacent to [Fallout] tiles>"
-  ]
+  "name": "GlobalUniques",
+  "uniques": [
+    "Cannot build [Giant Death Robot] units",
+    "Cannot build [Future Soldier] units",
+    "[+15]% Strength <for [Military] units> <after discovering [Future Tech]>",
+    "[+20]% Strength <for [Guided Missile] units>",
+    "New [Fighter] units start with [250] XP [in all cities] <for [America] Civilizations>",
+    "New [Bomber] units start with [250] XP [in all cities] <for [America] Civilizations>",
+    "New [Aircraft Carrier] units start with [250] XP [in all cities] <for [America] Civilizations>",
+    "New [Submarine] units start with [250] XP [in all cities] <for [America] Civilizations>",
+    "New [Melee Water] units start with [250] XP [in all cities] <for [America] Civilizations>",
+    "New [Gunpowder] units start with [100] XP [in all cities] <for [America] Civilizations>",
+    "[+15]% Strength <for [Fighter] units> <for [America] Civilizations>",
+    "[+15]% Strength <for [Bomber] units> <for [America] Civilizations>",
+    "[+15]% Strength <for [Aircraft Carrier] units> <for [America] Civilizations>",
+    "[+15]% Strength <for [Melee Water] units> <for [America] Civilizations>",
+    "[+15]% Strength <for [Submarine] units> <for [America] Civilizations>"
+  ],
+  "unitUniques": [
+    "Can carry [2] extra [Aircraft] units <for [Carrier] units>",
+    "Can carry [6] extra [Missile] units <for [Nuclear Submarine] units>",
+    "[This Unit] is destroyed <upon turn start> <for [Missile] units> <in [City center] tiles> <in tiles adjacent to [Fallout] tiles>",
+    "[This Unit] is destroyed <upon turn start> <for [Bomber] units> <in [City center] tiles> <in tiles adjacent to [Fallout] tiles>"
+  ]
 }
