@@ -1,0 +1,7 @@
+json
+{
+  "isBaseRuleset": false,
+  "constants": {
+    "cityAirUnitCapacity": 10
+  }
+}
